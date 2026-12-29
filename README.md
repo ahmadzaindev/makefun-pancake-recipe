@@ -1,8 +1,8 @@
 # makefun-pancake-recipe
 
-![make.fun competition](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-pancakes-6ab0ba08.svg)
-![rank](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-pancakes-6ab0ba08/ahmadzaindev/makefun-pancake-recipe/rank.svg)
-![reward](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-pancakes-6ab0ba08/ahmadzaindev/makefun-pancake-recipe/reward.svg)
+[![make.fun](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-pancakes-6ab0ba08.svg)](https://make.fun/c/u-zbgdsb-one-line-recipe-for-the-perfect-pancakes-6ab0ba08)
+[![rank](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-pancakes-6ab0ba08/ahmadzaindev/makefun-pancake-recipe/rank.svg)](https://make.fun/c/u-zbgdsb-one-line-recipe-for-the-perfect-pancakes-6ab0ba08)
+[![reward](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-pancakes-6ab0ba08/ahmadzaindev/makefun-pancake-recipe/reward.svg)](https://make.fun/c/u-zbgdsb-one-line-recipe-for-the-perfect-pancakes-6ab0ba08)
 
 A stdlib-only Python program that scores five one-line pancake recipes on cookability — ratio, leavening and acid, rest, pan heat, flip cue, and one memorable trick — then writes the winner to entry.txt.
 
